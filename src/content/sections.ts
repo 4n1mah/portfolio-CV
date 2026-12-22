@@ -214,8 +214,8 @@ const es = {
     kicker: "Herramientas · Conocimientos · Crecimiento",
     preview: ["Backend", "Bases de datos", "Integraciones e IA", "Datos y automatización"],
     groups: [
-      { name: "Backend y desarrollo", items: ["Python", "FastAPI", "Pydantic", "Next.js", "TypeScript", "JavaScript", "HTML", "Git"] },
-      { name: "Bases de datos", items: ["SQL", "PostgreSQL", "SQLAlchemy", "Prisma", "Modelado de datos"] },
+      { name: "Backend y desarrollo", items: ["C#", ".NET", "Python", "FastAPI", "Pydantic", "Next.js", "TypeScript", "JavaScript", "HTML", "Git"] },
+      { name: "Bases de datos", items: ["SQL", "SQL Server", "PostgreSQL", "SQLAlchemy", "Prisma", "Modelado de datos"] },
       { name: "Integraciones e IA", items: ["APIs REST", "JSON", "XML", "WhatsApp Business API", "Gemini API", "Groq", "Firebase"] },
       { name: "Pruebas y despliegue", items: ["pytest", "Vitest", "Railway", "Vercel"] },
       {
@@ -566,8 +566,8 @@ const en: Content = {
     kicker: "Tools · Knowledge · Growth",
     preview: ["Backend", "Databases", "Integrations & AI", "Data & automation"],
     groups: [
-      { name: "Backend & development", items: ["Python", "FastAPI", "Pydantic", "Next.js", "TypeScript", "JavaScript", "HTML", "Git"] },
-      { name: "Databases", items: ["SQL", "PostgreSQL", "SQLAlchemy", "Prisma", "Data modeling"] },
+      { name: "Backend & development", items: ["C#", ".NET", "Python", "FastAPI", "Pydantic", "Next.js", "TypeScript", "JavaScript", "HTML", "Git"] },
+      { name: "Databases", items: ["SQL", "SQL Server", "PostgreSQL", "SQLAlchemy", "Prisma", "Data modeling"] },
       { name: "Integrations & AI", items: ["REST APIs", "JSON", "XML", "WhatsApp Business API", "Gemini API", "Groq", "Firebase"] },
       { name: "Testing & deployment", items: ["pytest", "Vitest", "Railway", "Vercel"] },
       {

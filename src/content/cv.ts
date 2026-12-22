@@ -155,8 +155,8 @@ const es: Cv = {
     },
   ],
   skills: [
-    { label: "Desarrollo", items: "Python, FastAPI, Pydantic, TypeScript, JavaScript, React, Next.js, Git" },
-    { label: "Bases de datos", items: "SQL, PostgreSQL, SQLAlchemy, Prisma, modelado de datos" },
+    { label: "Desarrollo", items: "C#, .NET, Python, FastAPI, TypeScript, JavaScript, React, Next.js, Git" },
+    { label: "Bases de datos", items: "SQL, SQL Server, PostgreSQL, SQLAlchemy, Prisma, modelado de datos" },
     { label: "Integraciones e IA", items: "APIs REST, WhatsApp Business API, Gemini API, Groq, Firebase" },
     { label: "Pruebas y despliegue", items: "pytest, Vitest, Railway, Vercel" },
     { label: "Datos", items: "Pandas, NumPy, Excel avanzado (Power Query, Power Pivot), Salesforce, AWS" },
@@ -275,8 +275,8 @@ const en: Cv = {
     },
   ],
   skills: [
-    { label: "Development", items: "Python, FastAPI, Pydantic, TypeScript, JavaScript, React, Next.js, Git" },
-    { label: "Databases", items: "SQL, PostgreSQL, SQLAlchemy, Prisma, data modeling" },
+    { label: "Development", items: "C#, .NET, Python, FastAPI, TypeScript, JavaScript, React, Next.js, Git" },
+    { label: "Databases", items: "SQL, SQL Server, PostgreSQL, SQLAlchemy, Prisma, data modeling" },
     { label: "Integrations & AI", items: "REST APIs, WhatsApp Business API, Gemini API, Groq, Firebase" },
     { label: "Testing & deployment", items: "pytest, Vitest, Railway, Vercel" },
     { label: "Data", items: "Pandas, NumPy, advanced Excel (Power Query, Power Pivot), Salesforce, AWS" },
