@@ -50,7 +50,7 @@ const es: Cv = {
   location: "República Dominicana",
   role: "Desarrollador de Software",
   summary:
-    "Desarrollador de software que lleva productos de la arquitectura al despliegue: servicios en Python y FastAPI, interfaces en Next.js y TypeScript sobre PostgreSQL. Construí la plataforma completa de Kan-M —bot de WhatsApp, sitio, panel y app Android—, hoy en uso diario. Vengo de operaciones: parto del proceso de negocio, no del código. Inglés avanzado.",
+    "Desarrollador de software: automatizaciones RPA en Arajet, servicios en Python y FastAPI, e interfaces en Next.js y TypeScript sobre PostgreSQL. Construí la plataforma completa de Kan-M —bot de WhatsApp, sitio, panel y app Android—, hoy en uso diario. Vengo de operaciones: parto del proceso de negocio, no del código. Inglés avanzado.",
   headings: { summary: "Perfil", education: "Educación", experience: "Experiencia", projects: "Proyectos", skills: "Habilidades e idiomas" },
   education: [
     { org: "Instituto Tecnológico de las Américas (ITLA)", location: "Santo Domingo, R.D.", degree: "Tecnólogo en Desarrollo de Software", dates: "2023 – Actualidad" },
@@ -59,15 +59,29 @@ const es: Cv = {
   ],
   experience: [
     {
+      org: "Arajet",
+      location: "Santo Domingo, R.D.",
+      roles: [
+        {
+          title: "Desarrollador de Software Junior",
+          dates: "Nov 2026 – Actualidad",
+          bullets: [
+            "Construyo, actualizo y doy mantenimiento a automatizaciones RPA sobre procesos de negocio.",
+            "Diagnostico y corrijo bugs en los procesos que ya corren en producción.",
+          ],
+        },
+      ],
+    },
+    {
       org: "Data Vimenca",
       location: "Santo Domingo, R.D.",
       roles: [
         {
           title: "Analista de Tiempo Real (Workforce Management)",
-          dates: "Sep 2026 – Actualidad",
+          dates: "Sep 2026 – Nov 2026",
           bullets: [
-            "Monitoreo la operación en vivo y coordino los ajustes cuando las métricas del día se desvían.",
-            "Codifico actividades y excepciones de agentes en el sistema de WFM para que los horarios reflejen la operación real.",
+            "Monitoreé la operación en vivo y coordiné los ajustes cuando las métricas del día se desviaban.",
+            "Codifiqué actividades y excepciones de agentes en el sistema de WFM para que los horarios reflejaran la operación real.",
           ],
         },
       ],
@@ -108,13 +122,6 @@ const es: Cv = {
             "Gestioné ~60 tickets operativos diarios y envié reportes diarios de KPI a los departamentos a mi cargo.",
           ],
         },
-        {
-          title: "Ejecutivo de Cuentas de Ventas",
-          dates: "May 2025 – Oct 2025",
-          bullets: [
-            "Cerré ventas de principio a fin para clientes de EE. UU., con desempeño sobre el promedio del equipo.",
-          ],
-        },
       ],
     },
     {
@@ -125,8 +132,7 @@ const es: Cv = {
           title: "Coach de Soporte",
           dates: "Ene 2023 – May 2025",
           bullets: [
-            "Brindé soporte técnico y coaching en inglés a agentes de primera línea para clientes de Verizon en EE. UU.",
-            "Automaticé en Slack el envío de métricas individuales y los dashboards de un equipo de 15 agentes.",
+            "Soporte y coaching en inglés a agentes de Verizon; automaticé en Slack las métricas individuales y los dashboards de un equipo de 15.",
           ],
         },
       ],
@@ -149,7 +155,7 @@ const es: Cv = {
     },
   ],
   skills: [
-    { label: "Lenguajes y frameworks", items: "Python, FastAPI, Pydantic, TypeScript, JavaScript, React, Next.js, Git" },
+    { label: "Desarrollo", items: "Python, FastAPI, Pydantic, TypeScript, JavaScript, React, Next.js, Git" },
     { label: "Bases de datos", items: "SQL, PostgreSQL, SQLAlchemy, Prisma, modelado de datos" },
     { label: "Integraciones e IA", items: "APIs REST, WhatsApp Business API, Gemini API, Groq, Firebase" },
     { label: "Pruebas y despliegue", items: "pytest, Vitest, Railway, Vercel" },
@@ -166,7 +172,7 @@ const en: Cv = {
   location: "Dominican Republic",
   role: "Software Developer",
   summary:
-    "Software developer who takes products from architecture to deployment: Python and FastAPI services, Next.js and TypeScript interfaces over PostgreSQL. Built the whole Kan-M platform — WhatsApp bot, site, admin panel and Android app — in daily use today. I start from the business process, not the code. Advanced English.",
+    "Software developer: RPA automations at Arajet, Python and FastAPI services, and Next.js and TypeScript interfaces over PostgreSQL. Built the whole Kan-M platform — WhatsApp bot, site, admin panel and Android app — in daily use today. I start from the business process, not the code. Advanced English.",
   headings: { summary: "Profile", education: "Education", experience: "Experience", projects: "Projects", skills: "Skills & Languages" },
   education: [
     { org: "Instituto Tecnológico de las Américas (ITLA)", location: "Santo Domingo, R.D.", degree: "Associate Degree in Software Development", dates: "2023 – Present" },
@@ -175,15 +181,29 @@ const en: Cv = {
   ],
   experience: [
     {
+      org: "Arajet",
+      location: "Santo Domingo, R.D.",
+      roles: [
+        {
+          title: "Junior Software Developer",
+          dates: "Nov 2026 – Present",
+          bullets: [
+            "Build, update and maintain RPA automations over business processes.",
+            "Diagnose and fix bugs in the processes already running in production.",
+          ],
+        },
+      ],
+    },
+    {
       org: "Data Vimenca",
       location: "Santo Domingo, R.D.",
       roles: [
         {
           title: "Real-Time Analyst (Workforce Management)",
-          dates: "Sep 2026 – Present",
+          dates: "Sep 2026 – Nov 2026",
           bullets: [
-            "Monitor the operation live and coordinate adjustments when the day's metrics drift off target.",
-            "Code agent activities and exceptions in the WFM system so schedules reflect the real operation.",
+            "Monitored the operation live and coordinated adjustments when the day's metrics drifted off target.",
+            "Coded agent activities and exceptions in the WFM system so schedules reflected the real operation.",
           ],
         },
       ],
@@ -224,13 +244,6 @@ const en: Cv = {
             "Handled ~60 operational tickets per day and sent daily KPI reports to the departments I supported.",
           ],
         },
-        {
-          title: "Sales Account Executive",
-          dates: "May 2025 – Oct 2025",
-          bullets: [
-            "Owned every sale end to end for U.S. customers, at or above the team average.",
-          ],
-        },
       ],
     },
     {
@@ -241,8 +254,7 @@ const en: Cv = {
           title: "Support Coach",
           dates: "Jan 2023 – May 2025",
           bullets: [
-            "Supported and coached front-line agents in English for Verizon customers in the U.S.",
-            "Automated the Slack delivery of individual metrics and the Google Sheets dashboards for 15 agents.",
+            "Supported and coached Verizon agents in English; automated the Slack metrics delivery and dashboards for a team of 15.",
           ],
         },
       ],
@@ -263,7 +275,7 @@ const en: Cv = {
     },
   ],
   skills: [
-    { label: "Languages & frameworks", items: "Python, FastAPI, Pydantic, TypeScript, JavaScript, React, Next.js, Git" },
+    { label: "Development", items: "Python, FastAPI, Pydantic, TypeScript, JavaScript, React, Next.js, Git" },
     { label: "Databases", items: "SQL, PostgreSQL, SQLAlchemy, Prisma, data modeling" },
     { label: "Integrations & AI", items: "REST APIs, WhatsApp Business API, Gemini API, Groq, Firebase" },
     { label: "Testing & deployment", items: "pytest, Vitest, Railway, Vercel" },

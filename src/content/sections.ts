@@ -220,7 +220,7 @@ const es = {
       { name: "Pruebas y despliegue", items: ["pytest", "Vitest", "Railway", "Vercel"] },
       {
         name: "Datos y automatización",
-        items: ["Pandas", "NumPy", "Excel avanzado (Power Query, Power Pivot)", "Sigma Computing", "Google Sheets", "Tableau"],
+        items: ["RPA", "Pandas", "NumPy", "Excel avanzado (Power Query, Power Pivot)", "Sigma Computing", "Google Sheets", "Tableau"],
       },
       { name: "Herramientas", items: ["Salesforce CRM", "AWS", "Aspect WFM", "Slack", "Microsoft Teams"] },
     ],
@@ -231,17 +231,28 @@ const es = {
   experience: {
     title: "Experiencias",
     kicker: "Trayectoria · Colaboraciones · Logros",
-    preview: ["Data Vimenca", "Proyecto Kan-M", "National Debt Relief", "Alorica · Verizon", "Educación"],
+    preview: ["Arajet", "Data Vimenca", "Proyecto Kan-M", "National Debt Relief", "Alorica · Verizon"],
     timeline: [
+      {
+        role: "Desarrollador de Software Junior",
+        company: "Arajet",
+        period: "Nov 2026 — Actualidad",
+        description:
+          "Desarrollo y mantenimiento de automatizaciones RPA sobre procesos de negocio, además de la resolución de bugs.",
+        achievements: [
+          "Construyo, actualizo y doy mantenimiento a automatizaciones RPA de procesos internos",
+          "Diagnostico y corrijo bugs en los procesos que ya están en producción",
+        ],
+      },
       {
         role: "Analista de Tiempo Real (RTA)",
         company: "Data Vimenca",
-        period: "Sep 2026 — Actualidad",
+        period: "Sep 2026 — Nov 2026",
         description:
-          "Monitoreo en tiempo real de la operación y codificación en el sistema de WFM, vigilando que las métricas del día se cumplan mientras suceden.",
+          "Monitoreo en tiempo real de la operación y codificación en el sistema de WFM, vigilando que las métricas del día se cumplieran mientras sucedían.",
         achievements: [
-          "Superviso el desempeño de la operación en vivo y coordino los ajustes necesarios cuando las métricas se desvían",
-          "Codifico en el sistema de WFM las actividades y excepciones de los agentes, para que los horarios reflejen lo que realmente pasa en la operación",
+          "Supervisé el desempeño de la operación en vivo y coordiné los ajustes necesarios cuando las métricas se desviaban",
+          "Codifiqué en el sistema de WFM las actividades y excepciones de los agentes, para que los horarios reflejaran lo que realmente pasaba en la operación",
         ],
       },
       {
@@ -561,7 +572,7 @@ const en: Content = {
       { name: "Testing & deployment", items: ["pytest", "Vitest", "Railway", "Vercel"] },
       {
         name: "Data & automation",
-        items: ["Pandas", "NumPy", "Advanced Excel (Power Query, Power Pivot)", "Sigma Computing", "Google Sheets", "Tableau"],
+        items: ["RPA", "Pandas", "NumPy", "Advanced Excel (Power Query, Power Pivot)", "Sigma Computing", "Google Sheets", "Tableau"],
       },
       { name: "Tools", items: ["Salesforce CRM", "AWS", "Aspect WFM", "Slack", "Microsoft Teams"] },
     ],
@@ -572,17 +583,28 @@ const en: Content = {
   experience: {
     title: "Experience",
     kicker: "Career · Collaborations · Achievements",
-    preview: ["Data Vimenca", "Kan-M project", "National Debt Relief", "Alorica · Verizon", "Education"],
+    preview: ["Arajet", "Data Vimenca", "Kan-M project", "National Debt Relief", "Alorica · Verizon"],
     timeline: [
+      {
+        role: "Junior Software Developer",
+        company: "Arajet",
+        period: "Nov 2026 — Present",
+        description:
+          "Building and maintaining RPA automations over business processes, and fixing bugs.",
+        achievements: [
+          "Build, update and maintain RPA automations for internal processes",
+          "Diagnose and fix bugs in the processes already running in production",
+        ],
+      },
       {
         role: "Real-Time Analyst (RTA)",
         company: "Data Vimenca",
-        period: "Sep 2026 — Present",
+        period: "Sep 2026 — Nov 2026",
         description:
-          "Real-time monitoring of the operation and activity coding in the WFM system, keeping the day's metrics on target as they happen.",
+          "Real-time monitoring of the operation and activity coding in the WFM system, keeping the day's metrics on target as they happened.",
         achievements: [
-          "Track live operational performance and coordinate adjustments when metrics drift off target",
-          "Code agent activities and exceptions in the WFM system so schedules reflect what is actually happening on the floor",
+          "Tracked live operational performance and coordinated adjustments when metrics drifted off target",
+          "Coded agent activities and exceptions in the WFM system so schedules reflected what was actually happening on the floor",
         ],
       },
       {
